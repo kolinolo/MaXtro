@@ -12,6 +12,6 @@
 
   "interval_minutes": 180,
   "day_of_week":"mon-fri",
-  "time_range": "7:30 - 23:00"
+  "time_range": "07:30 - 23:00"
 }
 
