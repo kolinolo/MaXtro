@@ -10,8 +10,7 @@
   "script": "/opt/MaXtro/scripts/Backup nuvem.sh",
 
 
-  "interval_minutes": 180,
-  "day_of_week":"mon-fri",
-  "time_range": "07:30 - 23:00"
+
+  "start_time": ["12:00","00:00"]
 }
 
